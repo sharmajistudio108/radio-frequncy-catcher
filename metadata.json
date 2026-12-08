@@ -1,0 +1,6 @@
+{
+  "name": "WaveCatch",
+  "description": "Global live internet radio tuner and stream catcher to discover, tune, and listen to any radio station or stream URL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

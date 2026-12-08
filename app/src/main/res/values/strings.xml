@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">WaveCatch</string>
+    <string name="tagline_radio">Catch &amp; listen to any live radio worldwide</string>
+    <string name="tuner_title">Live Frequency Catcher</string>
+    <string name="tuner_subtitle">Auto-scan global FM/online stations or tune any direct radio stream URL.</string>
+    <string name="btn_scan_random">Scan &amp; Catch Random Radio</string>
+    <string name="btn_tune_url">Custom Stream URL</string>
+    <string name="search_placeholder">Search station, city, country, or genre…</string>
+    <string name="tab_discover">Discover</string>
+    <string name="tab_favorites">Saved</string>
+    <string name="tab_tuner">Dial Tuner</string>
+    <string name="status_live">ON AIR</string>
+    <string name="status_buffering">CATCHING SIGNAL…</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_error">SIGNAL LOST</string>
+    <string name="btn_sleep_timer">Sleep Timer</string>
+    <string name="cd_play_pause">Play or pause radio</string>
+    <string name="cd_next_station">Catch next radio station</string>
+    <string name="cd_prev_station">Previous radio station</string>
+    <string name="cd_favorite">Toggle favorite station</string>
+    <string name="cd_hero_radio">Glowing radio frequency waveforms</string>
+</resources>
